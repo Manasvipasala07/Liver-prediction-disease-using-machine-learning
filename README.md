@@ -1,0 +1,1 @@
+This is a Python Application that predicts whether a person is diagnoised with liver disease or not using Machine learning , After evaluating various various machine learning models svc is choosen to predict the liver disease using Flask based backend  for fetching results from ml model
